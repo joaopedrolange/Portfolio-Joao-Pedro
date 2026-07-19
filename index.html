@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfólio de João Pedro Lange, graduando em Engenharia de Computação e profissional de tecnologia." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="João Pedro Lange | Desenvolvedor Júnior" />
+    <meta property="og:description" content="Portfólio de João Pedro Lange: desenvolvimento, infraestrutura e sistemas de TI." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1500&q=85" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>João Pedro Lange | Tecnologia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Voltar ao inicio">JPL<span>.</span></a>
+      <nav aria-label="Navegação principal"><a href="#sobre">Perfil</a><a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a><a href="#competencias">Competências</a></nav>
+      <a class="header-cta" href="#contato">Contato <span data-lucide="arrow-up-right"></span></a>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow"><i></i>Disponível para oportunidades</p>
+          <h1>João Pedro<br /><span>Lange</span></h1>
+          <p class="hero-role">Desenvolvedor Júnior, com base prática em suporte, infraestrutura e sistemas de TI.</p>
+          <div class="hero-actions"><a class="primary-button" href="#contato">Entrar em contato <span data-lucide="arrow-up-right"></span></a><a class="secondary-button" href="https://github.com/Langezinhoo" target="_blank" rel="noreferrer">GitHub <span data-lucide="github"></span></a></div>
+        </div>
+        <div class="hero-visual" aria-label="Detalhe de circuito eletronico">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1500&q=85" alt="Detalhe de componentes de tecnologia" />
+          <div class="visual-overlay"><span>IBATÉ, SP</span><span>REMOTO / PRESENCIAL</span></div>
+        </div>
+      </section>
+
+      <section class="intro" id="sobre">
+        <p class="eyebrow">Perfil profissional</p>
+        <div class="intro-content"><h2>Graduando em <em>Engenharia de Computação</em>, buscando minha primeira oportunidade como desenvolvedor.</h2><p>Tenho interesse em desenvolvimento Front-end, Back-end ou Full Stack. Também estou aberto a oportunidades em suporte, infraestrutura e sistemas de TI, áreas nas quais já desenvolvi experiência prática de atendimento, manutenção e operação.</p></div>
+      </section>
+
+      <section class="focus" id="competencias">
+        <div class="section-heading"><p class="eyebrow">Areas de atuacao</p><p class="index">01 - 03</p></div>
+        <div class="focus-grid">
+          <article><span class="focus-number">01</span><span class="focus-icon" data-lucide="code-2"></span><h3>Desenvolvimento</h3><p>Prioridade profissional. Lógica de programação e desenvolvimento com C++, Java e Python.</p></article>
+          <article><span class="focus-number">02</span><span class="focus-icon" data-lucide="network"></span><h3>Infraestrutura</h3><p>Conhecimentos em redes, configuração de equipamentos, banco de dados e cloud.</p></article>
+          <article><span class="focus-number">03</span><span class="focus-icon" data-lucide="headset"></span><h3>Suporte de TI</h3><p>Atendimento presencial e remoto, manutenção, instalação e orientação a usuários.</p></article>
+        </div>
+      </section>
+
+      <section class="projects" id="projetos">
+        <div class="section-heading"><p class="eyebrow">Projetos</p><p class="index">Em evolução</p></div>
+        <article class="project-item">
+          <div class="project-copy"><p class="project-type">Python | Aplicação desktop</p><h3>Conversor e Processador de Imagens</h3><p>Aplicação desktop de Processamento Digital de Imagens desenvolvida durante a graduação. O projeto aplica arquitetura MVC e permite carregar, salvar e tratar imagens com conversões de cor, histogramas, limiarização, equalização e filtros de borda.</p><ul class="project-features"><li>Ajuste interativo de brilho e contraste</li><li>Conversões BGR, RGB, HSV, LAB, RGBA e CMYK</li><li>Histograma, limiarização global, Otsu e adaptativa</li><li>Filtros Canny e Sobel, com leitura de pixel BGR</li><li>Histórico de operações com registro de horário</li></ul><div class="project-tags"><span>Python</span><span>Tkinter</span><span>OpenCV</span><span>NumPy</span><span>Pillow</span><span>Matplotlib</span><span>MVC</span></div><a href="https://github.com/Langezinhoo/Trabalho-PDI" target="_blank" rel="noreferrer">Ver repositório <span data-lucide="arrow-up-right"></span></a></div>
+          <div class="project-status"><span data-lucide="images"></span><p>Código-fonte público no GitHub</p></div>
+        </article>
+        <article class="project-item project-item--next">
+          <div class="project-copy"><p class="project-type">TCC | Sistema web em planejamento</p><h3>Monitoramento de Impressoras em Rede</h3><p>Sistema web planejado para centralizar o monitoramento de impressoras em rede e reduzir paradas causadas por falhas, falta de suprimentos ou ausência de acompanhamento técnico. O tema nasce diretamente da minha experiência com suporte e manutenção de equipamentos.</p><ul class="project-features"><li>Coleta de contadores, status e níveis de suprimentos</li><li>Alertas operacionais para apoiar a manutenção preventiva</li><li>Painel web centralizado para acompanhamento remoto</li><li>Histórico de dados para análise de uso e ocorrências</li><li>Integração planejada por protocolo SNMP</li></ul><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SNMP</span><span>MySQL</span><span>Back-end em definição</span></div></div>
+          <div class="project-status"><span data-lucide="radio-tower"></span><p>Projeto em planejamento</p></div>
+        </article>
+      </section>
+
+      <section class="experience" id="experiencia">
+        <div class="section-heading"><p class="eyebrow">Trajetoria</p><p class="index">Experiencia e formacao</p></div>
+        <div class="timeline">
+          <article class="timeline-item"><div class="timeline-date">2023 - 2026</div><div><h3>Técnico de Impressão e Suporte de TI</h3><p class="company">Futura Digital Copiadoras | São Carlos, SP</p><p>Atendimento técnico presencial e remoto via AnyDesk e TeamViewer, com abertura de ordens de serviço e média de dois atendimentos presenciais por dia na cidade.</p><p>Instalação, atualização e manutenção de equipamentos Epson, Brother, Ricoh, HP e Toshiba, a laser e jato de tinta. Atuação com troca de peças, recarga de toners, remanufatura de unidades de imagem e fusoras, entregas e suporte direto por WhatsApp.</p></div></article>
+          <article class="timeline-item"><div class="timeline-date">2022</div><div><h3>Auxiliar de TI</h3><p class="company">São Carlos Clube | São Carlos, SP</p><p>Manutenção preventiva de computadores e periféricos, organizada por planilhas de controle desenvolvidas com o supervisor para padronizar atendimentos e reduzir ocorrências corretivas.</p><p>Configuração de estações, celulares de ponto de venda, roteadores, televisões, catracas, acessos faciais e câmeras. Também realizei passagem e crimpagem de cabos de rede nos padrões 568A e 568B, apoio técnico a eventos e montagem de pontos de venda.</p></div></article>
+          <article class="timeline-item"><div class="timeline-date">Dezembro de 2026</div><div><h3>Bacharelado em Engenharia de Computação</h3><p class="company">UNICEP | São Carlos, SP</p><p>Conclusão prevista para dezembro de 2026, mediante realização do estágio obrigatório. Formação focada na integração entre programação, sistemas computacionais e engenharia.</p></div></article>
+          <article class="timeline-item"><div class="timeline-date">216 horas</div><div><h3>Curso de Animação e Games</h3><p class="company">ZeeK Cursos | SP</p><p>Formação complementar em lógica de programação, Corel Draw, Adobe Photoshop, Illustrator, 3ds Max, Premiere, After Effects e Flash.</p></div></article>
+        </div>
+      </section>
+
+      <section class="stack">
+        <p class="eyebrow">Conhecimentos técnicos</p>
+        <div class="stack-list"><span>C++</span><span>Java</span><span>Python</span><span>Redes TCP/IP</span><span>Infraestrutura</span><span>Banco de dados</span><span>Cloud</span><span>Lógica de programação</span><span>Inglês técnico</span></div>
+      </section>
+
+      <section class="contact" id="contato">
+        <p class="eyebrow">Disponivel para oportunidades</p>
+        <h2>Vamos conversar<br />sobre o <em>proximo passo.</em></h2>
+        <div class="contact-links"><a href="mailto:joaopedrolange79@gmail.com">E-mail <span data-lucide="mail"></span></a><a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-lange-69b989218" target="_blank" rel="noreferrer">LinkedIn <span data-lucide="arrow-up-right"></span></a><a href="https://github.com/Langezinhoo" target="_blank" rel="noreferrer">GitHub <span data-lucide="arrow-up-right"></span></a><a href="https://wa.me/5516997384816" target="_blank" rel="noreferrer">WhatsApp <span data-lucide="arrow-up-right"></span></a></div>
+      </section>
+    </main>
+    <footer><p>João Pedro Lange &copy; 2026</p><p>Ibaté, SP | Remoto e presencial</p></footer>
+    <script src="https://unpkg.com/lucide@latest"></script><script>lucide.createIcons();</script>
+    <script src="app.js"></script>
+  </body>
+</html>
