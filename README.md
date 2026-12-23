@@ -38,5 +38,5 @@ O projeto está preparado para publicação na Vercel por meio de um repositóri
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/jo%C3%A3o-pedro-lange-69b989218
-- GitHub: https://github.com/Langezinhoo
+- GitHub: https://github.com/joaopedrolange
 - E-mail: joaopedrolange79@gmail.com
